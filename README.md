@@ -1,5 +1,11 @@
 # 렌탈 서비스 데이터 구축 프로젝트
 
+<br>
+
+📎 [포트폴리오 PDF 보기](https://drive.google.com/file/d/18HK65oVbpFNms1cn5ZC1n9ZYoqFTs4J2/view?usp=drive_link)
+
+<br>
+
 ## 1. 프로젝트 개요
 
 ### 서비스 소개
